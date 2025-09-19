@@ -1,0 +1,8 @@
+# Heavy files
+output.mp4
+yolo-3d-sep-9.zip
+yolo11n.pt
+
+# Ignore virtual environment
+venv/
+__pycache__/
